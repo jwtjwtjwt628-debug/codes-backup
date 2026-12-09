@@ -1,0 +1,15 @@
+Working directory: /home/jingwanting/codes/UDTL
+  [1/9] [3->0] Config K run1 ... 82.22%
+  [2/9] [3->0] Config K run2 ... 87.23%
+  [3/9] [3->0] Config K run3 ... 84.01%
+    => 3->0 Config K: 84.49±2.07
+  [4/9] [2->0] Config I run1 ... 76.13%
+  [5/9] [2->0] Config I run2 ... 81.77%
+  [6/9] [2->0] Config I run3 ... 77.86%
+    => 2->0 Config I: 78.59±2.36
+  [7/9] [3->2] Config J run1 ... 89.63%
+  [8/9] [3->2] Config J run2 ... 89.29%
+  [9/9] [3->2] Config J run3 ... 89.24%
+    => 3->2 Config J: 89.39±0.17
+
+Done: BJTU_verify2_20260612_0507.csv

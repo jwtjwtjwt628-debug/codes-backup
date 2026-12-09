@@ -1,0 +1,41 @@
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 359.26it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 461.26it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 395.56it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 460.29it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 426.10it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 492.31it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 425.28it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 480.61it/s]
+/home/jingwanting/codes/UDTL/run_chapter4_supplement.py:251: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed in 3.11. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap()`` or ``pyplot.get_cmap()`` instead.
+  cmap = plt.cm.get_cmap('tab10', 10)
+
+
+============================================================
+  t-SNE可视化
+============================================================
+
+=== Training Source_Only for t-SNE ===
+  Using checkpoint: ./checkpoint/DG/s_3_t_0/cnn_features_1d_0603-024540/99-0.7126-best_model.pth
+self.source_N [3]
+  Features saved: tsne_features/Source_Only.npz
+
+=== Training DANN for t-SNE ===
+  Using checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-024551/99-0.7969-best_model.pth
+self.source_N [3]
+  Features saved: tsne_features/DANN.npz
+
+=== Training CDANN_FG for t-SNE ===
+  Using checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-024602/99-0.8889-best_model.pth
+self.source_N [3]
+  Features saved: tsne_features/CDANN_FG.npz
+
+=== Training IEFG_CDAN for t-SNE ===
+  Using checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-024615/99-0.8084-best_model.pth
+self.source_N [3]
+  Features saved: tsne_features/IEFG_CDAN.npz
+
+=== Generating t-SNE plots ===
+t-SNE plotting failed: TSNE.__init__() got an unexpected keyword argument 'n_iter'
+
+All supplementary experiments done!
+

@@ -1,0 +1,4 @@
+﻿Experiment,Task,Method,Best Acc (%)
+Ablation,3->0,A1_DANN,99.23
+Ablation,3->0,A2_CDANN_FG_original,98.47
+Ablation,3->0,A3_plus_boltzmann_entropy,99.23

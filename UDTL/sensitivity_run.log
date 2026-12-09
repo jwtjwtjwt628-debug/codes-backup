@@ -1,0 +1,38 @@
+
+============================================================
+  参数敏感性分析
+============================================================
+
+=== Sensitivity: Entropy Temperature T ===
+  T=0.1 ... 85.82%
+  T=0.5 ... 90.42%
+  T=1.0 ... 86.97%
+  T=2.0 ... 81.61%
+  T=5.0 ... 81.99%
+
+=== Sensitivity: Warmup Epoch ===
+  warmup=0 ... 84.67%
+  warmup=5 ... 89.27%
+  warmup=10 ... 84.67%
+  warmup=20 ... 86.21%
+  warmup=30 ... 80.46%
+
+=== Sensitivity: tau_high (tau_low fixed=0.5) ===
+  tau_high=0.6 ... 88.12%
+  tau_high=0.7 ... 84.67%
+  tau_high=0.8 ... 89.27%
+  tau_high=0.9 ... 82.76%
+  tau_high=0.95 ... 88.12%
+
+=== Sensitivity: lam_entropy ===
+  lam_entropy=0.0 ... 89.27%
+  lam_entropy=0.01 ... 83.91%
+  lam_entropy=0.05 ... 84.67%
+  lam_entropy=0.1 ... 81.61%
+  lam_entropy=0.5 ... 86.59%
+  lam_entropy=1.0 ... 78.93%
+
+Sensitivity results saved to: Chapter4_sensitivity_20260603_0100.csv
+
+All supplementary experiments done!
+

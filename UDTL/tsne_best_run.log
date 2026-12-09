@@ -1,0 +1,78 @@
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 358.51it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 460.82it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 389.08it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 436.62it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 599.23it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 652.01it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 482.70it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 549.11it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 386.96it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 445.37it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 402.31it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 459.48it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 401.49it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 427.71it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 362.38it/s]
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 423.62it/s]
+
+
+============================================================
+  Condition: moderate
+============================================================
+
+  Training Source_Only ...
+    Checkpoint: ./checkpoint/DG/s_3_t_0/cnn_features_1d_0603-050654/199-0.8429-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Training DANN ...
+    Checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-050711/199-0.9349-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Training CDANN_FG ...
+    Checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-050730/199-0.8851-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Training IEFG_CDAN ...
+    Checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-050758/199-0.9732-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Plotting t-SNE for moderate...
+  Saved tsne_moderate_class.png
+  Saved tsne_moderate_domain.png
+  Saved tsne_moderate_detail.png
+
+============================================================
+  Condition: standard
+============================================================
+
+  Training Source_Only ...
+    Checkpoint: ./checkpoint/DG/s_3_t_0/cnn_features_1d_0603-050853/299-0.8046-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Training DANN ...
+    Checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-050950/299-0.9770-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Training CDANN_FG ...
+    Checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-051102/299-0.9923-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Training IEFG_CDAN ...
+    Checkpoint: ./checkpoint/DA/s_3_t_0/cnn_features_1d_0603-051408/299-0.9847-best_model.pth
+self.source_N [3]
+    Features saved (309+261 samples)
+
+  Plotting t-SNE for standard...
+  Saved tsne_standard_class.png
+  Saved tsne_standard_domain.png
+  Saved tsne_standard_detail.png
+
+All t-SNE plots generated!
+

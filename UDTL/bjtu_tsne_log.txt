@@ -1,0 +1,31 @@
+
+============================================================
+  BJTU t-SNE: task 3->2
+============================================================
+
+  Training Source_Only ...
+    Checkpoint: ./checkpoint/DG/s_3_t_2/cnn_features_1d_0624-055515/199-0.6152-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+
+  Training DANN ...
+    Checkpoint: ./checkpoint/DA/s_3_t_2/cnn_features_1d_0624-060308/199-0.8788-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+
+  Training CDANN_FG ...
+    Checkpoint: ./checkpoint/DA/s_3_t_2/cnn_features_1d_0624-061358/199-0.6743-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+
+  Training IEFG_CDAN ...
+    Checkpoint: ./checkpoint/DA/s_3_t_2/cnn_features_1d_0624-063708/199-0.8830-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+
+  Plotting t-SNE ...
+  Saved bjtu_tsne_class.png
+  Saved bjtu_tsne_domain.png
+  Saved bjtu_tsne_detail.png
+
+All BJTU t-SNE plots generated!

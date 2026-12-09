@@ -1,0 +1,108 @@
+============================================================
+Step 1: Extract features from best checkpoints
+============================================================
+  Source_Only: ./checkpoint/DG/s_3_t_2/cnn_features_1d_0611-012250/104-0.6949-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+  DANN: ./checkpoint/DA/s_3_t_2/cnn_features_1d_0624-060308/199-0.8788-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+  CDANN_FG: ./checkpoint/DA/s_3_t_2/cnn_features_1d_0624-061358/199-0.6743-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+  IEFG_CDAN: ./checkpoint/DA/s_3_t_2/cnn_features_1d_0612-032518/199-0.9152-best_model.pth
+BJTU source_N: [3] target_N: [2]
+    Features saved (6666+6666 samples)
+
+============================================================
+Step 2: Score t-SNE configurations
+============================================================
+  perp= 15 seed=   0: class=0.2274 domain=0.0004 combined=0.2270
+  perp= 15 seed=   7: class=0.2303 domain=0.0003 combined=0.2300
+  perp= 15 seed=  13: class=0.2343 domain=0.0004 combined=0.2339
+  perp= 15 seed=  42: class=0.2287 domain=0.0004 combined=0.2283
+  perp= 15 seed=  99: class=0.2338 domain=0.0004 combined=0.2335
+  perp= 15 seed= 123: class=0.2291 domain=0.0004 combined=0.2288
+  perp= 15 seed= 256: class=0.2289 domain=0.0004 combined=0.2285
+  perp= 15 seed= 512: class=0.2277 domain=0.0004 combined=0.2274
+  perp= 15 seed= 777: class=0.2279 domain=0.0004 combined=0.2275
+  perp= 15 seed=2024: class=0.2325 domain=0.0004 combined=0.2321
+  perp= 20 seed=   0: class=0.2575 domain=0.0003 combined=0.2572
+  perp= 20 seed=   7: class=0.2465 domain=0.0003 combined=0.2463
+  perp= 20 seed=  13: class=0.2602 domain=0.0003 combined=0.2600
+  perp= 20 seed=  42: class=0.2449 domain=0.0003 combined=0.2446
+  perp= 20 seed=  99: class=0.2591 domain=0.0003 combined=0.2588
+  perp= 20 seed= 123: class=0.2558 domain=0.0003 combined=0.2555
+  perp= 20 seed= 256: class=0.2479 domain=0.0002 combined=0.2477
+  perp= 20 seed= 512: class=0.2590 domain=0.0003 combined=0.2587
+  perp= 20 seed= 777: class=0.2589 domain=0.0003 combined=0.2586
+  perp= 20 seed=2024: class=0.2588 domain=0.0003 combined=0.2585
+  perp= 25 seed=   0: class=0.2589 domain=0.0003 combined=0.2587
+  perp= 25 seed=   7: class=0.2574 domain=0.0002 combined=0.2571
+  perp= 25 seed=  13: class=0.2501 domain=0.0003 combined=0.2498
+  perp= 25 seed=  42: class=0.2588 domain=0.0003 combined=0.2586
+  perp= 25 seed=  99: class=0.2587 domain=0.0003 combined=0.2585
+  perp= 25 seed= 123: class=0.2521 domain=0.0003 combined=0.2518
+  perp= 25 seed= 256: class=0.2544 domain=0.0002 combined=0.2542
+  perp= 25 seed= 512: class=0.2509 domain=0.0003 combined=0.2506
+  perp= 25 seed= 777: class=0.2568 domain=0.0002 combined=0.2566
+  perp= 25 seed=2024: class=0.2576 domain=0.0002 combined=0.2574
+  perp= 30 seed=   0: class=0.2516 domain=0.0002 combined=0.2514
+  perp= 30 seed=   7: class=0.2519 domain=0.0002 combined=0.2517
+  perp= 30 seed=  13: class=0.2520 domain=0.0002 combined=0.2518
+  perp= 30 seed=  42: class=0.2543 domain=0.0003 combined=0.2540
+  perp= 30 seed=  99: class=0.2538 domain=0.0003 combined=0.2535
+  perp= 30 seed= 123: class=0.2550 domain=0.0003 combined=0.2548
+  perp= 30 seed= 256: class=0.2564 domain=0.0003 combined=0.2562
+  perp= 30 seed= 512: class=0.2569 domain=0.0003 combined=0.2566
+  perp= 30 seed= 777: class=0.2538 domain=0.0003 combined=0.2536
+  perp= 30 seed=2024: class=0.2523 domain=0.0003 combined=0.2521
+  perp= 35 seed=   0: class=0.2698 domain=0.0002 combined=0.2696
+  perp= 35 seed=   7: class=0.2690 domain=0.0002 combined=0.2688
+  perp= 35 seed=  13: class=0.2738 domain=0.0002 combined=0.2736
+  perp= 35 seed=  42: class=0.2747 domain=0.0002 combined=0.2744
+  perp= 35 seed=  99: class=0.2714 domain=0.0002 combined=0.2712
+  perp= 35 seed= 123: class=0.2734 domain=0.0002 combined=0.2732
+  perp= 35 seed= 256: class=0.2736 domain=0.0002 combined=0.2734
+  perp= 35 seed= 512: class=0.2720 domain=0.0002 combined=0.2718
+  perp= 35 seed= 777: class=0.2733 domain=0.0002 combined=0.2731
+  perp= 35 seed=2024: class=0.2730 domain=0.0002 combined=0.2728
+  perp= 40 seed=   0: class=0.2924 domain=0.0002 combined=0.2922
+  perp= 40 seed=   7: class=0.2932 domain=0.0002 combined=0.2930
+  perp= 40 seed=  13: class=0.2893 domain=0.0002 combined=0.2892
+  perp= 40 seed=  42: class=0.2901 domain=0.0002 combined=0.2899
+  perp= 40 seed=  99: class=0.2913 domain=0.0002 combined=0.2911
+  perp= 40 seed= 123: class=0.2919 domain=0.0002 combined=0.2917
+  perp= 40 seed= 256: class=0.2920 domain=0.0002 combined=0.2918
+  perp= 40 seed= 512: class=0.2916 domain=0.0002 combined=0.2914
+  perp= 40 seed= 777: class=0.2923 domain=0.0002 combined=0.2921
+  perp= 40 seed=2024: class=0.2928 domain=0.0002 combined=0.2926
+  perp= 50 seed=   0: class=0.3094 domain=0.0001 combined=0.3093
+  perp= 50 seed=   7: class=0.3063 domain=0.0001 combined=0.3062
+  perp= 50 seed=  13: class=0.3058 domain=0.0001 combined=0.3057
+  perp= 50 seed=  42: class=0.3077 domain=0.0001 combined=0.3076
+  perp= 50 seed=  99: class=0.3039 domain=0.0001 combined=0.3038
+  perp= 50 seed= 123: class=0.3035 domain=0.0001 combined=0.3033
+  perp= 50 seed= 256: class=0.3047 domain=0.0001 combined=0.3045
+  perp= 50 seed= 512: class=0.3054 domain=0.0001 combined=0.3053
+  perp= 50 seed= 777: class=0.3064 domain=0.0001 combined=0.3063
+  perp= 50 seed=2024: class=0.3032 domain=0.0001 combined=0.3031
+
+Top 5:
+  perp=50, seed=0: class=0.3094, domain=0.0001, combined=0.3093
+  perp=50, seed=42: class=0.3077, domain=0.0001, combined=0.3076
+  perp=50, seed=777: class=0.3064, domain=0.0001, combined=0.3063
+  perp=50, seed=7: class=0.3063, domain=0.0001, combined=0.3062
+  perp=50, seed=13: class=0.3058, domain=0.0001, combined=0.3057
+
+============================================================
+Step 3: Generate plots for top 3 configs
+============================================================
+  Saved bjtu_tsne_v2_class_top1.png (perp=50, seed=0, score=0.3093)
+  Saved bjtu_tsne_v2_domain_top1.png
+  Saved bjtu_tsne_v2_class_top2.png (perp=50, seed=42, score=0.3076)
+  Saved bjtu_tsne_v2_domain_top2.png
+  Saved bjtu_tsne_v2_class_top3.png (perp=50, seed=777, score=0.3063)
+  Saved bjtu_tsne_v2_domain_top3.png
+
+Done! Check top1/2/3 and pick the best.

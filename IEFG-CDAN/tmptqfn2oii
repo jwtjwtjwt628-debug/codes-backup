@@ -1,0 +1,3 @@
+eval "$(/home/jingwanting/anaconda3/bin/conda shell.posix hook)"
+conda activate  /home/jingwanting/anaconda3/envs/iefg
+python run_ratio_sensitivity.py

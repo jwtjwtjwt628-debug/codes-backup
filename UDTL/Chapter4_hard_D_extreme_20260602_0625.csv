@@ -1,0 +1,21 @@
+﻿Scenario,Task,Method,Best Acc (%),sample_ratio,noise,epochs
+D_extreme,3->0,Source_Only,90.42,0.1,0.05,100
+D_extreme,3->0,DAN_MMD,80.08,0.1,0.05,100
+D_extreme,3->0,DANN,90.04,0.1,0.05,100
+D_extreme,3->0,CDANN_FG_original,89.27,0.1,0.05,100
+D_extreme,3->0,IEFG_CDAN,86.21,0.1,0.05,100
+D_extreme,3->012,Source_Only,90.65,0.1,0.05,100
+D_extreme,3->012,DAN_MMD,87.46,0.1,0.05,100
+D_extreme,3->012,DANN,89.62,0.1,0.05,100
+D_extreme,3->012,CDANN_FG_original,91.45,0.1,0.05,100
+D_extreme,3->012,IEFG_CDAN,84.49,0.1,0.05,100
+D_extreme,0->123,Source_Only,89.19,0.1,0.05,100
+D_extreme,0->123,DAN_MMD,90.16,0.1,0.05,100
+D_extreme,0->123,DANN,90.49,0.1,0.05,100
+D_extreme,0->123,CDANN_FG_original,87.14,0.1,0.05,100
+D_extreme,0->123,IEFG_CDAN,88.86,0.1,0.05,100
+D_extreme,2->013,Source_Only,94.53,0.1,0.05,100
+D_extreme,2->013,DAN_MMD,93.74,0.1,0.05,100
+D_extreme,2->013,DANN,89.98,0.1,0.05,100
+D_extreme,2->013,CDANN_FG_original,91.46,0.1,0.05,100
+D_extreme,2->013,IEFG_CDAN,94.87,0.1,0.05,100

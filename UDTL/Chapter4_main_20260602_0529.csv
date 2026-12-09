@@ -1,0 +1,18 @@
+﻿Experiment,Task,Method,Best Acc (%)
+Main,0->1,Source_Only,99.68
+Main,0->1,DAN_MMD,100.0
+Main,0->1,DANN_Global,100.0
+Main,0->1,CDANN,100.0
+Main,0->1,CDANN_FG,100.0
+Main,0->1,IEFG_CDAN,100.0
+Main,0->2,Source_Only,100.0
+Main,0->2,DAN_MMD,100.0
+Main,0->2,DANN_Global,100.0
+Main,0->2,CDANN,100.0
+Main,0->2,CDANN_FG,100.0
+Main,0->2,IEFG_CDAN,100.0
+Main,0->3,Source_Only,98.38
+Main,0->3,DAN_MMD,92.23
+Main,0->3,DANN_Global,100.0
+Main,0->3,CDANN,100.0
+Main,0->3,CDANN_FG,100.0

@@ -1,0 +1,13 @@
+﻿Experiment,Task,Method,Best Acc (%)
+Ablation,3->0,A1_DANN,98.85
+Ablation,3->0,A2_CDANN_FG_original,98.85
+Ablation,3->0,A3_plus_boltzmann_entropy,99.23
+Ablation,3->0,A4_plus_curriculum,99.62
+Ablation,3->0,A5_plus_dual_threshold,99.23
+Ablation,3->0,A6_full_IEFG_CDAN,99.62
+Ablation,3->012,A1_DANN,99.77
+Ablation,3->012,A2_CDANN_FG_original,98.06
+Ablation,3->012,A3_plus_boltzmann_entropy,94.18
+Ablation,3->012,A4_plus_curriculum,98.29
+Ablation,3->012,A5_plus_dual_threshold,99.66
+Ablation,3->012,A6_full_IEFG_CDAN,100.0

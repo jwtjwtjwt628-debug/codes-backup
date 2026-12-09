@@ -1,0 +1,17 @@
+﻿Experiment,Task,Method,Best Acc (%)
+SSDG,"[0]->[1,2,3]",Source_Only,98.27
+SSDG,"[0]->[1,2,3]",DANN_Global,100.0
+SSDG,"[0]->[1,2,3]",CDANN_FG,99.89
+SSDG,"[0]->[1,2,3]",IEFG_CDAN,99.03
+SSDG,"[1]->[0,2,3]",Source_Only,99.77
+SSDG,"[1]->[0,2,3]",DANN_Global,100.0
+SSDG,"[1]->[0,2,3]",CDANN_FG,99.77
+SSDG,"[1]->[0,2,3]",IEFG_CDAN,99.77
+SSDG,"[2]->[0,1,3]",Source_Only,99.77
+SSDG,"[2]->[0,1,3]",DANN_Global,99.89
+SSDG,"[2]->[0,1,3]",CDANN_FG,99.09
+SSDG,"[2]->[0,1,3]",IEFG_CDAN,99.77
+SSDG,"[3]->[0,1,2]",Source_Only,87.12
+SSDG,"[3]->[0,1,2]",DANN_Global,99.66
+SSDG,"[3]->[0,1,2]",CDANN_FG,98.86
+SSDG,"[3]->[0,1,2]",IEFG_CDAN,99.89
